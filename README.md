@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi👋,  I'm Syed Immam Hossain
+Sophomore Computer Science and Engineering (CSE) student at the **University of Global Village (UGV)**. I am passionate about software development, solving computational problems, and continuously learning new technologies.
 
-<!--
-**syedimmamhossain/syedimmamhossain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🎓 **Education:** B.Sc. in CSE (4th Semester) at UGV
+- 💡 **Interests:** Software Engineering, Algorithms, and Web Development
+- 🌱 **Currently Learning:** Advanced Data Structures and Backend Technologies
+- 🤝 **Collaboration:** Open to contributing to open-source projects and collaborating on innovative ideas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | C, C++, Java (or your preferred languages) |
+| **Web Dev** | HTML5, CSS3, JavaScript |
+| **Tools & Platforms** | Git, GitHub, VS Code |
